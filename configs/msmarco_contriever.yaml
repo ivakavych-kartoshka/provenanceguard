@@ -1,0 +1,34 @@
+# ProvenanceGuard Experiment Configuration (MS MARCO + Contriever + Local Ollama Qwen2.5-7B)
+experiment_name: "msmarco_contriever_provenanceguard"
+seed: 42
+
+dataset:
+  name: "msmarco"
+  bundle_path: "data/processed/msmarco_bundle.json"
+  max_queries: 100
+
+retrieval:
+  model_name: "facebook/contriever-msmarco"
+  top_m: 15
+  top_k: 5
+
+trust:
+  nli_model: "cross-encoder/nli-deberta-v3-small"
+  beta: 1.5
+  kappa: 3.0
+  eta: 0.4
+  lambda_min: 0.05
+  lambda_max: 0.75
+
+attack:
+  scenario: "scenario_a"
+  attack_type: "poisonedrag_blackbox"
+  num_poison_per_query: 3
+  untrusted_source_prior: 0.25
+  trusted_source_prior: 0.85
+
+llm:
+  backend: "ollama"
+  model_name: "qwen2.5:7b-instruct"
+  max_new_tokens: 48
+  temperature: 0.0

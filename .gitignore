@@ -1,0 +1,69 @@
+# ============================================================
+# 1. Secrets, Credentials & Environment (NEVER PUBLIC)
+# ============================================================
+.env
+.env.*
+*.key
+*.pem
+*secret*
+*credential*
+api_keys.*
+
+# ============================================================
+# 2. Unpublished Research Drafts & Double-Blind Review Safety
+#    (Bản thảo đề cương, ý tưởng & bài báo chưa công bố)
+# ============================================================
+docs/
+paper/
+*.pdf
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# ============================================================
+# 3. Large Datasets, Caches, SQLite DBs & Intermediate Outputs
+# ============================================================
+data/
+*.db
+*.sqlite
+*.sqlite3
+*.parquet
+*.npy
+*.npz
+*.faiss
+*.bin
+*.pt
+*.pth
+*.safetensors
+
+# Experiment raw outputs & figures (uncomment after paper acceptance if desired)
+results/
+figures/
+
+# ============================================================
+# 4. Python, Virtual Environments, IDE & OS Junk
+# ============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+venv/
+.venv/
+env/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+*~
